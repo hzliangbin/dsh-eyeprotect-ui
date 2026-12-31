@@ -1,0 +1,6 @@
+# Eye-care theme + break reminders for the DSH Web UI.
+# The Host half is intentionally empty: all rendering, timers, and theme
+# overrides live in the Client half (`dsh.client`).
+- insert:
+    - id: dsh-eyeprotect-ui
+      name: dsh-eyeprotect-ui

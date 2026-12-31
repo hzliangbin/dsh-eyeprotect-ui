@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Eye care">
+  <rect width="64" height="64" rx="16" fill="#F2EADA"/>
+  <path d="M10 33c5.7-8.6 13.1-12.9 22-12.9S48.3 24.4 54 33c-5.7 8.6-13.1 12.9-22 12.9S15.7 41.6 10 33Z" fill="#FFFDF7" stroke="#3E6248" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="32" cy="33" r="7.2" fill="#5F8A6A"/>
+  <circle cx="34.6" cy="30.4" r="2.3" fill="#FFFDF7"/>
+  <path d="M32 16.4c3.2-4.6 7.6-6.2 13-4.9-1.9 5.4-5.8 8.3-11.6 8.7" fill="#8FBE98" stroke="#3E6248" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
